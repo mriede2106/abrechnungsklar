@@ -69,7 +69,7 @@ ${rules("energie")}`,
 
   "pilot-anfrage": {
     kuerzel: "nk",
-    titel: "Abrechnungsklar – Prüfbericht Betriebskosten",
+    titel: "Abrechnungsfest – Prüfbericht Betriebskosten",
     dateiFelder: ["abrechnung", "vorjahr", "mietvertrag", "heizkosten"],
     system: `Du bist ein sehr genauer Prüfer für Betriebskostenabrechnungen privater Vermieter (Wohnraum, Deutschland). Du prüfst die Abrechnung, bevor sie an den Mieter geht, und findest Fehler, die den Vermieter Nachforderungen kosten oder Streit auslösen.
 

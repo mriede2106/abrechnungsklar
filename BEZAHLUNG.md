@@ -1,4 +1,4 @@
-# Vermieterklar – Bezahlung einrichten (Stripe)
+# Abrechnungsfest – Bezahlung einrichten (Stripe)
 
 Ablauf für den Kunden:
 **Paket wählen → 2 Häkchen → Stripe Checkout → zurück auf die Seite → Upload-Formular freigeschaltet → `submission-created` prüft die Zahlung → KI-Prüfung wie bisher**

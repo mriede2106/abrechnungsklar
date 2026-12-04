@@ -1,13 +1,13 @@
-// Vermieterklar – Zahlungslogik (Stripe-REST-API, ohne npm-Abhängigkeit)
+// Abrechnungsfest – Zahlungslogik (Stripe-REST-API, ohne npm-Abhängigkeit)
 // Umgebungsvariablen in Netlify:
 //   STRIPE_SECRET_KEY  sk_test_… zum Testen, später sk_live_…
 //   SITE_URL           optional, z. B. https://abrechnungsklar.netlify.app
 
 // Pakete passend zur Auswahl "Wohneinheiten im Objekt" im Formular
 export const PAKETE = {
-  s: { name: "Vermieterklar – Prüfung 1–2 Wohneinheiten", label: "1–2 Wohneinheiten", betrag: 2900, maxEinheiten: 2 },
-  m: { name: "Vermieterklar – Prüfung 3–6 Wohneinheiten", label: "3–6 Wohneinheiten", betrag: 4900, maxEinheiten: 6 },
-  l: { name: "Vermieterklar – Prüfung 7–12 Wohneinheiten", label: "7–12 Wohneinheiten", betrag: 7900, maxEinheiten: 12 },
+  s: { name: "Abrechnungsfest – Prüfung 1–2 Wohneinheiten", label: "1–2 Wohneinheiten", betrag: 2900, maxEinheiten: 2 },
+  m: { name: "Abrechnungsfest – Prüfung 3–6 Wohneinheiten", label: "3–6 Wohneinheiten", betrag: 4900, maxEinheiten: 6 },
+  l: { name: "Abrechnungsfest – Prüfung 7–12 Wohneinheiten", label: "7–12 Wohneinheiten", betrag: 7900, maxEinheiten: 12 },
 };
 
 // Wie oft ein Kauf eine Prüfung auslösen darf (z. B. falls die falsche Datei hochgeladen wurde)
